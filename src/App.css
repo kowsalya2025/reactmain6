@@ -1,0 +1,54 @@
+/* Page */
+.app { min-height: 100vh; background: #f7f7fb; padding: 24px; font-family: system-ui, Arial; }
+.title { text-align: center; margin-bottom: 20px; }
+
+/* Grid */
+.grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Card */
+.emp-card {
+  background: #fff;
+  border: 1px solid #e9e9ef;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.emp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.emp-name { margin: 0; font-size: 18px; font-weight: 700; }
+
+.emp-status {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid;
+}
+.emp-status.active { color: #0a7d2a; border-color: #bfe9ca; background: #e9f9ee; }
+.emp-status.inactive { color: #b60000; border-color: #f5c2c2; background: #fde8e8; }
+
+.emp-line { margin: 6px 0; color: #333; }
+
+.emp-btn {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+.emp-btn:hover { background: #2563eb; }
+.emp-btn:disabled { background: #cbd5e1; cursor: not-allowed; }
